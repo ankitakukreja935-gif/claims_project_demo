@@ -1,0 +1,14 @@
+{
+  "status_map": {
+    "Closed": "CLOSED",
+    "CLSD": "CLOSED",
+    "C": "CLOSED",
+    "Open": "OPEN",
+    "OPN": "OPEN",
+    "O": "OPEN"
+  },
+  "odyssey_sources": [
+    { "ou_code": "BCR", "source_table": "poc_bronze_bcr.raw_claims" },
+    { "ou_code": "BAM", "source_table": "poc_bronze_bam.raw_claims" }
+  ]
+}
